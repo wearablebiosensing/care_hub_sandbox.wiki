@@ -9,6 +9,7 @@ An Android application that can collect daily health biometric data from the _He
 
 ***
 In this aim, we will focus on the integration of data structures and data communication standards in our development pipeline. Data collected via the smartwatch application will be integrated into the CareHub data dashboard. Fast Healthcare Interoperability Resources (FHIR) data standard will be followed  for this integration.
+
 **Aim 3: CareHub Data Dashboard for AI Analytics: (Year 3):  **
 
 ***
